@@ -16,9 +16,6 @@ Schema-driven UI runtime for LLM agents (Vue + dynamic component rendering + mic
 ### **Collaborative Canvas Editor (WASM prototype)**
 Real-time editor using CRDT logic with multi-user concurrency
 
-### **Mock Test Platform for Law Students**
-Full-stack system (Vue + Node) with question banks, analytics dashboards, and secure test flows
-
 </details>
 
 ---
